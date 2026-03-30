@@ -1,5 +1,10 @@
 ﻿namespace knightmoves;
 public class Registration
 {
-    // Add your code here
+ public bool ValidateAge(){
+     if ValidateAge(){
+         return "old enough"
+     }
+     return ""
+ }
 }
